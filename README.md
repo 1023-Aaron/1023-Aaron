@@ -1,16 +1,26 @@
-## Hi there 👋
-
-<!--
-**1023-Aaron/1023-Aaron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1 align="center">Aaron · 深度智耀</h1>
+<p align="center">企业主权智能 · 端侧模型 / 后训练方向人才连接</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/方向-企业主权智能-2563eb?style=for-the-badge" alt="方向：企业主权智能">
+  <img src="https://img.shields.io/badge/关注-端侧模型%20%2F%20后训练-0891b2?style=for-the-badge" alt="关注：端侧模型 / 后训练">
+  <img src="https://img.shields.io/badge/状态-开放交流-16a34a?style=for-the-badge" alt="状态：开放交流">
+</p>
+我是谁
+我是 Aaron，在深度智耀负责关键技术岗位的寻访与连接。我们做的事可以一句话概括：让企业用自有设备与算力跑自己的模型，用自有数据持续改进，把数据、权重和部署的控制权交回企业自己手里——我们叫它「企业主权智能」。
+我长期关注的是两条技术线的交汇处：
+- 端侧模型 — 模型选择、量化、蒸馏、推理优化，以及在真实设备上的内存 / 功耗 / 时延预算
+- 后训练 — 数据构造、SFT / RL / RLVR、reward 设计、评测与泛化
+我在找什么样的人
+两个方向，都欢迎直接聊：
+方向
+我们看重什么
+技术带头人（端侧智能 / 后训练）
+有能讲清楚的代表作；既定的了方向，也肯亲自下场；端侧或后训练至少有一侧拿得出硬证据
+产品负责人 / 产品一号位
+做过 B 端 0 到 1；能把技术语言翻译成客户价值；敢对需求准入签字
+年薪人民币 200 万元起，不设上限。全球范围招募。具体细节，邮件里聊更直接。
+怎么找到我
+- 📮 邮箱：chenlin4401@qq.com（首选，我每天看）
+- 💬 在这里 Issues 区留言也行，我看到会回
+- 🔗 深度智耀 · 企业主权智能
+如果你正在做端侧模型或后训练，并且认真想过「这件事到底该怎么落地」，我很想认识你。不用先准备简历，先聊聊就好。
